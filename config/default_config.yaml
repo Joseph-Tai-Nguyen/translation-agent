@@ -1,0 +1,53 @@
+# Translate Mate Default Configuration
+# User overrides can be placed in ~/.config/translate-mate/config.yaml (macOS/Linux)
+# or %APPDATA%\translate-mate\config.yaml (Windows).
+
+languages:
+  source: "auto"
+  target: "vi"             # Default target language (Vietnamese)
+  smart_flip: true         # If source is detected as target (e.g., vi), flip to smart_flip_target
+  smart_flip_target: "en"  # Fallback target when smart_flip triggers
+
+capture:
+  auto_trigger_enabled: true
+  trigger_delay_ms: 120
+  badge_auto_hide_seconds: 4.0
+  min_selection_chars: 1
+  max_selection_chars: 6000
+  clipboard_fallback_enabled: true
+  clipboard_timeout_ms: 180
+  hotkey_windows: "ctrl+shift+t"
+  hotkey_macos: "cmd+shift+t"
+  excluded_apps:
+    - "1password"
+    - "keepass"
+    - "bitwarden"
+
+replies:
+  auto_suggest_contexts:
+    - "email"
+    - "chat"
+  default_tones:
+    - "professional"
+    - "concise"
+    - "friendly"
+  max_suggestions: 3
+  include_native_explanation: true
+
+ai:
+  provider: "agy_cli"      # Options: agy_cli | agy_sdk | mock
+  timeout_seconds: 25.0
+  agy_cli:
+    executable: "agy"      # Overridable via AGY_CLI_PATH environment variable
+    extra_args: []         # Configure non-interactive flags matching installed `agy --help`
+
+cache:
+  enabled: true
+  max_entries: 1000
+  ttl_hours: 168           # 7 days
+
+ui:
+  theme: "system"          # system | light | dark
+  popup_width: 400
+  popup_height: 440
+  start_minimized_to_tray: true

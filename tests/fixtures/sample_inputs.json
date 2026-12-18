@@ -1,0 +1,58 @@
+{
+  "scenarios": [
+    {
+      "id": "outlook-business-email",
+      "app_name": "OUTLOOK.EXE",
+      "window_title": "Q3 Timeline Update - Message (HTML)",
+      "expected_context": "email",
+      "source_lang": "en",
+      "target_lang": "vi",
+      "text": "Hi team,\n\nCould you please share the latest status on the Q3 deliverables before 5:00 PM today? We need to align with the client before tomorrow's steering committee.\n\nBest,\nAlex"
+    },
+    {
+      "id": "teams-casual-chat",
+      "app_name": "ms-teams.exe",
+      "window_title": "Chat | Alex Nguyen | Microsoft Teams",
+      "expected_context": "chat",
+      "source_lang": "en",
+      "target_lang": "vi",
+      "text": "Hey, do you have 10 mins to hop on a quick call about the API timeout issue?"
+    },
+    {
+      "id": "excel-cell-note",
+      "app_name": "EXCEL.EXE",
+      "window_title": "Budget_FY26.xlsx - Excel",
+      "expected_context": "spreadsheet_note",
+      "source_lang": "en",
+      "target_lang": "vi",
+      "text": "Variance exceeds 12% threshold; pending finance sign-off prior to invoice release."
+    },
+    {
+      "id": "pdf-single-word",
+      "app_name": "Acrobat.exe",
+      "window_title": "Service_Level_Agreement.pdf - Adobe Acrobat",
+      "expected_context": "document",
+      "source_lang": "en",
+      "target_lang": "vi",
+      "text": "escalation"
+    },
+    {
+      "id": "preview-macos-paragraph",
+      "app_name": "Preview",
+      "window_title": "Architecture_Proposal.pdf",
+      "expected_context": "document",
+      "source_lang": "en",
+      "target_lang": "vi",
+      "text": "The gateway enforces strict rate limiting per tenant to prevent noisy-neighbor degradation during peak loads."
+    },
+    {
+      "id": "sublime-note-vietnamese-smart-flip",
+      "app_name": "Sublime Text",
+      "window_title": "meeting_notes.md - Sublime Text",
+      "expected_context": "code_or_note",
+      "source_lang": "vi",
+      "target_lang": "en",
+      "text": "Cảm ơn anh đã gửi tài liệu, em sẽ rà soát và phản hồi trước 3 giờ chiều mai ạ."
+    }
+  ]
+}
